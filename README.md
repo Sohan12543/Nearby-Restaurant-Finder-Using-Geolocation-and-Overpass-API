@@ -32,7 +32,4 @@ A Python-based tool that fetches nearby restaurants based on user location (pinc
 4. Each restaurant is assigned a random rating (3.0 - 5.0)
 5. Top 10 restaurants are sorted and displayed by rating
 
----
-
-## 📸 Sample Output
 
